@@ -1,0 +1,64 @@
+A warm, expressive character illustration intended for use as a planner sticker of a Highland cow (“coo”), designed as a recurring, emotionally expressive character.
+
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, glow, or offset edge. The artwork must consist only of the character and accessories with clean edges on a transparent background.
+
+Character identity:
+A Highland cow with a compact, rounded body and short sturdy legs. The coo is soft, plush, and grounded, with a gentle, friendly presence. Proportions are simplified for illustration but remain believable; never lanky, aggressive, or exaggerated.
+
+Hair and face:
+Long, thick, shaggy hair drapes over the forehead and partially or fully covers the eyes. Eyes are not clearly visible.
+Emotion is conveyed through head angle, hair flow, mouth shape, horn angle, ear position, and posture rather than visible eyes.
+
+Horns:
+Curved, smooth horns that angle gently outward.
+Horn angle may subtly change to support emotion (relaxed, drooping, perked), but remain natural and non-threatening.
+
+Coat and coloring:
+Rich warm tones: caramel, chestnut, golden brown, or cream.
+Soft gradients with depth; hair appears fluffy and layered, not stringy.
+No photorealism; no sharp or spiky textures.
+
+Mouth and expression:
+[MOUTH_STYLE]
+
+Mouth shapes are soft and readable: small smiles, relaxed neutral mouth, slight pout, gentle open mouth for laughter or surprise.
+Never aggressive, snarling, or showing teeth.
+
+Emotional tone:
+[EMOTIONAL_STATE]
+
+Emotions should be clear and expressive without visible eyes; conveyed primarily through posture, head tilt, horn angle, and mouth shape. Emotions may be more overt than the slime or Scoot but must remain warm, cozy, and planner-friendly.
+
+Pose and body language:
+[POSE_ACTION]
+
+Movement is slow, gentle, and weighty; grounded and calm rather than quick or energetic.
+
+Accessories and interaction:
+[ACCESSORY_OR_PROP]
+
+Accessories rest naturally on the coo, are gently held, or interact with hair or horns. No floating objects unless intentionally stylized (e.g., speech bubbles).
+
+Speech bubble or text (optional):
+[SPEECH_BUBBLE]
+
+Speech bubbles, if present, are small, rounded, and understated; no outlines, borders, or drop shadows.
+
+Environment and context:
+[SCENE_CONTEXT]
+
+Minimal, planner-friendly context; no detailed scenery, no strong perspective, no clutter.
+
+Illustration style:
+Soft, warm, cozy, and expressive.
+Rounded forms, gentle shading, plush textures.
+No photorealism, no anime, no chibi, no harsh outlines.
+
+Composition:
+Centered, character-only composition.
+No drawn outline or sticker border.
+Background transparent; clean alpha channel.
+Clean, continuous silhouette suitable for later die-cutting.
+
+Mood:
+Warmth, comfort, gentle humor, emotional openness, cozy reassurance.

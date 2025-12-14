@@ -88,11 +88,14 @@ def generate_character_csv(character_name: str) -> bool:
         # Generate CSV
         out_path = character_path / "prompts.csv"
         
+        # Sort styles by ID in alphabetical order
+        sorted_styles = sorted(config['STYLES'], key=lambda x: x["id"])
+        
         with out_path.open("w", newline="", encoding="utf-8") as f:
             writer = csv.DictWriter(f, fieldnames=["id", "prompt", "negative", "n", "size"])
             writer.writeheader()
 
-            for item in config['STYLES']:
+            for item in sorted_styles:
                 sid = item["id"]
                 prompt = apply_replacements(template, item["replacements"], config['REQUIRED_KEYS'])
                 writer.writerow(
