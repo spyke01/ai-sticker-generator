@@ -2,6 +2,7 @@ import os
 import csv
 import base64
 import time
+import argparse
 from datetime import datetime
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -105,12 +106,23 @@ def generate_single_image_set(row: Dict[str, Any], row_index: int, run_dir: Path
         return f"✗ Failed {sticker_id}: {str(e)}"
 
 def main():
-    in_path = Path("prompts.csv")
+    parser = argparse.ArgumentParser(description="Generate images from prompts CSV")
+    parser.add_argument("--character", "-c", default="slime", 
+                       help="Character name (default: slime)")
+    args = parser.parse_args()
+    
+    character = args.character
+    character_dir = Path("characters") / character
+    
+    if not character_dir.exists():
+        raise SystemExit(f"Character directory not found: {character_dir}")
+    
+    in_path = character_dir / "prompts.csv"
     if not in_path.exists():
-        raise SystemExit("prompts.csv not found. Create it with columns: id,prompt,negative,n,size")
+        raise SystemExit(f"prompts.csv not found in {character_dir}. Create it with columns: id,prompt,negative,n,size")
 
     run_stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
-    run_dir = OUT_DIR / run_stamp
+    run_dir = OUT_DIR / character / run_stamp
     run_dir.mkdir(parents=True, exist_ok=True)
 
     with in_path.open("r", newline="", encoding="utf-8") as f:
@@ -147,6 +159,7 @@ def main():
             print(result)
 
     print(f"Done. Images saved to: {run_dir}")
+    print(f"Character: {character}")
 
 if __name__ == "__main__":
     main()

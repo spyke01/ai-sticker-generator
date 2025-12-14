@@ -24,11 +24,16 @@ Pose, props, and environment:
 [POSE_PROP_CONTEXT].
 Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Composition: 
+centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
 Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
 
 Mood: quiet humanity, emotional honesty, subtle fantasy charm.
 
 Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.
+Soft internal glow only; no ambient scene lighting. 
+Do not tint the background. 
+No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. 
+Any glow must be contained strictly within the slime body and props. 
+The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.

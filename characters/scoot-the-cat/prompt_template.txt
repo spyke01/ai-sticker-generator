@@ -1,0 +1,48 @@
+A minimalist yet warm, character-driven sticker illustration of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
+
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
+
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
+
+Pose and body language:
+[POSE_ACTION]
+
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
+
+Accessories and interaction:
+[ACCESSORY_OR_PROP]
+
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
+
+Speech bubble or vocalization (optional):
+[SPEECH_BUBBLE]
+
+Speech bubbles are small, rounded, and understated; placed near the mouth without covering the face.
+
+Environment and context:
+[SCENE_CONTEXT]
+
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
+
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
+
+Composition:
+Centered, sticker-ready composition.
+Character and props only; no white sticker border.
+Transparent background preferred.
+
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.

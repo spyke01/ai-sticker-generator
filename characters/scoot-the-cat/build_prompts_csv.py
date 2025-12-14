@@ -4,19 +4,20 @@ from pathlib import Path
 from datetime import datetime
 
 TEMPLATE_PATH = Path("prompt_template.txt")
-OUT_CSV = Path("prompts_generated.csv")
+OUT_CSV = Path("prompts.csv")
 
 DEFAULT_N = 1
 DEFAULT_SIZE = "1024x1024"
 
 # Put your negative prompt here once; it will be copied into every row.
 DEFAULT_NEGATIVE = (
-    "Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; "
-    "avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; "
-    "avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; "
-    "avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; "
-    "avoid logos or brand marks;",
-    "cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting."
+    "Avoid tall or long-legged cats; avoid kittens or baby proportions;",
+    "avoid chibi or super-deformed styles; avoid anime or manga styles;",
+    "avoid hyper-realistic fur; avoid sharp claws or aggressive poses;"
+    "avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;"
+    "avoid harsh lighting; avoid detailed backgrounds;"
+    "avoid logos or text except approved speech bubbles;"
+"
 )
 
 # Each entry becomes one CSV row.

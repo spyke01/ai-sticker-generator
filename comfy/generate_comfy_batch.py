@@ -2,6 +2,7 @@ import csv
 import json
 import os
 import time
+import argparse
 from pathlib import Path
 from typing import Any, Dict, Optional
 
@@ -17,7 +18,6 @@ NEGATIVE_BASE = (
     "avoid logos or brand marks."
 )
 
-TEMPLATE_PATH = Path("prompt_template.txt")
 WORKFLOW_PATH = Path("workflow_api.json")
 OUT_DIR = Path("out")
 META_DIR = Path("meta")
@@ -165,9 +165,11 @@ def wait_for_result(prompt_id: str) -> Dict[str, Any]:
             return hist[prompt_id]
         time.sleep(0.5)
 
-def download_images(history_item: Dict[str, Any], sticker_id: str):
+def download_images(history_item: Dict[str, Any], sticker_id: str, output_dir: Path = None):
     # SaveImage node outputs show filenames; fetch from /view
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    if output_dir is None:
+        output_dir = OUT_DIR
+    output_dir.mkdir(parents=True, exist_ok=True)
 
     outputs = history_item.get("outputs", {})
     saved = 0
@@ -184,7 +186,7 @@ def download_images(history_item: Dict[str, Any], sticker_id: str):
             r = requests.get(f"{COMFY_URL}/view", params=params, timeout=120)
             r.raise_for_status()
 
-            out_path = OUT_DIR / f"{sticker_id}_{saved+1}.png"
+            out_path = output_dir / f"{sticker_id}_{saved+1}.png"
             out_path.write_bytes(r.content)
             saved += 1
 
@@ -192,7 +194,22 @@ def download_images(history_item: Dict[str, Any], sticker_id: str):
         raise RuntimeError("No images found in ComfyUI history outputs. Ensure workflow ends with SaveImage.")
 
 def main():
-    template = TEMPLATE_PATH.read_text(encoding="utf-8")
+    parser = argparse.ArgumentParser(description="Generate images using ComfyUI from stickers CSV")
+    parser.add_argument("--character", "-c", default="slime", 
+                       help="Character name (default: slime)")
+    args = parser.parse_args()
+    
+    character = args.character
+    character_dir = Path("../characters") / character
+    
+    if not character_dir.exists():
+        raise SystemExit(f"Character directory not found: {character_dir}")
+    
+    template_path = character_dir / "prompt_template.txt"
+    if not template_path.exists():
+        raise SystemExit(f"Template not found: {template_path}")
+    
+    template = template_path.read_text(encoding="utf-8")
     base_workflow = json.loads(WORKFLOW_PATH.read_text(encoding="utf-8"))
 
     # Identify required nodes
@@ -215,9 +232,14 @@ def main():
     if not ksampler_id or not latent_id:
         raise RuntimeError("Workflow must include KSampler and EmptyLatentImage nodes.")
 
-    META_DIR.mkdir(parents=True, exist_ok=True)
+    # Update output directories to include character
+    character_out_dir = OUT_DIR / character
+    character_meta_dir = META_DIR / character
+    character_out_dir.mkdir(parents=True, exist_ok=True)
+    character_meta_dir.mkdir(parents=True, exist_ok=True)
 
-    with open("stickers.csv", newline="", encoding="utf-8") as f:
+    csv_path = "stickers.csv"
+    with open(csv_path, newline="", encoding="utf-8") as f:
         reader = csv.DictReader(f)
         for row in reader:
             sticker_id = row["id"].strip()
@@ -251,11 +273,11 @@ def main():
                     "height": latent_node["widgets_values"][1],
                 },
             }
-            (META_DIR / f"{sticker_id}.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
+            (character_meta_dir / f"{sticker_id}.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
 
             prompt_id = queue_prompt(wf)
             hist_item = wait_for_result(prompt_id)
-            download_images(hist_item, sticker_id)
+            download_images(hist_item, sticker_id, character_out_dir)
 
             print(f"Saved: {sticker_id}")
 
