@@ -1,681 +1,1061 @@
 id,prompt,negative,n,size
-m_focus_headphones,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+scoot_m_calm_neutral,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a leaf or branch sprig
+Pose and body language:
+Standing or softly settled posture; body relaxed and balanced; neutral forward gaze; no active motion; calm baseline day indicator.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+No props.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: tiny subtle closed smile.
+Speech bubble or vocalization (optional):
+None.
 
-Emotional tone: calm concentration.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-wearing over-ear headphones; posture suggests quiet focus; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-m_deep_work,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_m_focus_deep_work,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small gear
+Pose and body language:
+Seated or grounded posture with a subtle forward lean; eyes gently narrowed with focus; minimal movement; composed and intentional.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+Wearing simple matte over-ear headphones; no logos; headphones sit naturally over ears.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: small neutral mouth, barely curved.
+Speech bubble or vocalization (optional):
+None.
 
-Emotional tone: deep work, steady and composed.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-subtle forward-leaning posture; no props; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-m_meeting_day,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_m_tired_low_energy,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a tiny calendar page
+Pose and body language:
+Slightly slumped posture; lowered head; soft shoulders; slow, heavy body language; quiet fatigue without exaggeration.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+No props.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: neutral mouth.
+Speech bubble or vocalization (optional):
+None.
 
-Emotional tone: meeting-heavy day, polite and present.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-holding a simple matte notebook; no logos; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-m_admin_errands,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_m_overwhelmed,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small checklist card
+Pose and body language:
+Compressed posture; body slightly hunched; tense stillness; emotion conveyed through posture, not facial exaggeration.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+A small, simple checklist card near one paw, lightly touched; no readable text.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: tiny subtle closed smile.
+Speech bubble or vocalization (optional):
+A small speech bubble reading “…”
 
-Emotional tone: getting things done, practical and calm.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-holding a minimalist clipboard; no text; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-m_deadline_push,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_m_rest_recovery,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small hourglass
+Pose and body language:
+Fully relaxed posture; loafed or curled; eyes half-lidded or closed; rest and permission to recharge.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+A small neutral blanket corner tucked under Scoot; no patterns.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: straight determined mouth.
+Speech bubble or vocalization (optional):
+None.
 
-Emotional tone: deadline push, focused resolve.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-upright posture; no props; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-m_travel_day,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_m_appointment_obligation,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a realistic compass
+Pose and body language:
+Upright, alert posture; waiting stance; eyes forward; calm presence, polite and ready.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+A tiny minimalist clock icon near Scoot; no numbers; matte neutral tone.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: neutral mouth with calm confidence.
+Speech bubble or vocalization (optional):
+None.
 
-Emotional tone: travel day, grounded anticipation.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-wearing a small backpack; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-m_family_time,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_m_travel_away,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small heart charm
+Pose and body language:
+Contained travel posture; sitting calmly with body subtly compressed as if in a seat; grounded and steady, not dramatic.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+A small luggage tag near Scoot’s paw; no readable text; no logos.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: tiny subtle closed smile.
+Speech bubble or vocalization (optional):
+None.
 
-Emotional tone: family time, warm and steady.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-relaxed posture; no props; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-m_rest_recharge,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_m_productive_momentum,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small sprig with leaf
+Pose and body language:
+Open posture with a slight upward lift; gentle forward motion implied; quiet confidence, not excitement.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+A simple pen near one paw, lightly held; no branding.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: relaxed resting mouth.
+Speech bubble or vocalization (optional):
+None.
 
-Emotional tone: rest day, permission to recharge.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-lying slightly flatter, more spread at the base; no props; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-m_workout,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_m_quiet_joy,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small kettlebell
+Pose and body language:
+Softly uplifted posture; relaxed openness; subtle content expression; emotion conveyed through ease and balance.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+A small heart charm resting near Scoot; matte and minimal.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: tiny subtle closed smile.
+Speech bubble or vocalization (optional):
+A small speech bubble reading “mwah”
 
-Emotional tone: training day, energized but controlled.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-holding a simple matte water bottle; no logos; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-m_sick_day,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_m_reflection_pause,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small thermometer icon
+Pose and body language:
+Still, centered posture; gaze angled slightly downward; calm inward focus; quiet pause without sadness.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+A small closed journal near Scoot; no text; no logos.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: small flat mouth.
+Speech bubble or vocalization (optional):
+None.
 
-Emotional tone: low energy, taking it easy.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-slumped posture; no props; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-d_coffee_morning,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_d_start_day_stretch,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: coffee beans
+Pose and body language:
+Gentle morning stretch; body waking up; subtle upward motion; no exaggerated arching; calm start.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+No props.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: tiny subtle closed smile.
+Speech bubble or vocalization (optional):
+None.
 
-Emotional tone: slow morning readiness.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-holding a simple matte coffee mug; steam is subtle and minimal; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-d_planning_session,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_d_midday_checkin,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small pen nib
+Pose and body language:
+Balanced, grounded stance; neutral expression; calm presence meant to sit alongside notes.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+A small sticky note near Scoot; blank; matte neutral tone.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: neutral mouth.
+Speech bubble or vocalization (optional):
+None.
 
-Emotional tone: planning and clarity, calm focus.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-holding a minimalist pen; no logos; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-d_problem_solving,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_d_deep_focus_session,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small puzzle piece
+Pose and body language:
+Forward-leaning focused posture; attentive eyes; minimal distractions; composed, steady work mode.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+Wearing simple matte over-ear headphones; no logos.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: small neutral mouth, barely curved.
+Speech bubble or vocalization (optional):
+A small speech bubble reading “hmph”
 
-Emotional tone: working through complexity, steady.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-subtle leaning posture; no props; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-d_calls_day,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_d_task_completion_relief,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a simple phone handset icon
+Pose and body language:
+Relaxed exhale posture; shoulders easing down; subtle sense of release; no celebration, just calm relief.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+A small checkmark card near Scoot; abstract mark only; no readable text.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: tiny subtle closed smile.
+Speech bubble or vocalization (optional):
+A small speech bubble reading “…”
 
-Emotional tone: calls and follow-ups, present and polite.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-holding a minimalist smartphone; blank screen; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-d_finance_day,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_d_stuck_procrastination,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small coin
+Pose and body language:
+Paused posture; slight head tilt; motion arrested; quiet resistance to starting; emotion conveyed through stillness.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+A small yarn string near one paw, untouched; minimal and neat.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: neutral mouth with calm confidence.
+Speech bubble or vocalization (optional):
+A small speech bubble reading “hey.”
 
-Emotional tone: money admin, clear and disciplined.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-holding a simple envelope; no text; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-d_creative_build,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_d_decision_making,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small lightbulb
+Pose and body language:
+Thoughtful pose; head slightly tilted; gaze off-center; calm evaluation, not anxiety.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+A small open notebook near Scoot; blank pages; no text.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: tiny subtle closed smile.
+Speech bubble or vocalization (optional):
+A small speech bubble reading “mrrp”
 
-Emotional tone: building something new, quietly excited.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-holding a minimalist sticky note; no text; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-d_emails_inbox,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_d_creative_work,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small envelope
+Pose and body language:
+Open exploratory posture; gentle paw movement implied; quiet curiosity; playful but restrained.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+Batting a small fluffy yarn ball with one paw; neutral colors; no clutter.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: small neutral mouth, barely curved.
+Speech bubble or vocalization (optional):
+None.
 
-Emotional tone: inbox cleanup, steady and practical.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-holding a simple mail tray; no text; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-d_tired_late,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_d_late_afternoon_fatigue,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small crescent moon
+Pose and body language:
+Heavier posture; lowered energy; soft droop in stance; not asleep yet, just drained.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+No props.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: relaxed resting mouth.
+Speech bubble or vocalization (optional):
+A small speech bubble reading “…”
 
-Emotional tone: late day fatigue, gentle exhaustion.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-slightly slumped posture; no props; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-d_overwhelmed,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_d_evening_winddown,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: crumpled paper note
+Pose and body language:
+Relaxed seated or reclining posture; eyes softened; body decompressing; calm wind-down.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+A small matte tea mug near Scoot; no logos; no steam overload.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: small flat mouth.
+Speech bubble or vocalization (optional):
+None.
 
-Emotional tone: overloaded, barely holding it together.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-posture subtly tense; no props; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
-d_journal_reflection,"A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024
+scoot_d_end_of_day_reflection,"A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
-Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+Character identity:
+Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
 
-Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+Face and expression:
+Scoot has a permanently grumpy-looking face paired with a very sweet, affectionate demeanor. His eyes are large, round, and bright blue, with a soft reflective shine. His mouth is small and neutral or slightly downturned; expression conveys gentle annoyance, quiet judgment, or sleepy affection rather than anger.
 
-Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+Coat and coloring:
+Primary fur color is warm cream, tan, and light brown.
+Face mask, ears, tail, and paws are deep dark brown to near-black.
+Subtle gradient transitions between colors; soft, painterly blending.
+Fur texture is plush and fluffy but simplified; no photorealism, no individual hair strands.
 
-Primary internal motif: a small leaf sprig
+Pose and body language:
+Still, grounded posture; inward-facing calm; quiet presence meant to close the day.
 
-Secondary internal motif (optional): air bubbles only
-Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+Scoot’s posture should feel grounded and cozy: sitting low, loafed, lying on his side, standing alert on short legs, or sitting upright like a meerkat with his front paws lifted.
+Movement is small and deliberate, never chaotic.
 
-Face and emotion:
+Accessories and interaction:
+A small closed journal near Scoot; no text; no logos.
 
-Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+Accessories interact naturally with Scoot’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
 
-Mouth: neutral mouth.
+Speech bubble or vocalization (optional):
+A small speech bubble reading “mwah”
 
-Emotional tone: reflection, honest and calm.
-Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
-Pose, props, and environment:
-resting posture; no props; no background elements.
-Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+Environment and context:
+No background elements; transparent background only.
 
-Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
 
-Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
-Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
-Lighting and rendering constraints:
-Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.","('Avoid tall or stretched silhouettes; avoid bell-shaped or helmet-like domes; avoid rigid geometry; avoid sharp angles; avoid stone, concrete, or chalk textures; avoid pale or desaturated greens; avoid neon colors; avoid exaggerated cartoon expressions; avoid chibi styling; avoid cluttered interiors; avoid horror or grotesque elements; avoid logos or brand marks;', 'cinematic lighting, ambient glow, atmospheric haze, vignette, background color cast, scene lighting.')",1,1024x1024
+Mood:
+Comfort, quiet humor, affectionate grumpiness, cozy companionship.",Avoid tall or long-legged cats; avoid kittens or baby proportions;avoid chibi or super-deformed styles; avoid anime or manga styles;avoid hyper-realistic fur; avoid sharp claws or aggressive poses;avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;avoid harsh lighting; avoid detailed backgrounds;avoid logos or text except approved speech bubbles;,1,1024x1024

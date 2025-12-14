@@ -1,4 +1,6 @@
-A minimalist yet warm, character-driven sticker illustration of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named Scoot, designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
 
 Character identity:
 Scoot is a Minuet cat (short-legged, compact body). He is small, low to the ground, and slightly rounded, with short legs and a plush, dense coat. His proportions are realistic but simplified for illustration; never tall, lanky, or athletic.
@@ -27,7 +29,7 @@ No floating objects unless intentionally stylized (e.g., speech bubbles).
 Speech bubble or vocalization (optional):
 [SPEECH_BUBBLE]
 
-Speech bubbles are small, rounded, and understated; placed near the mouth without covering the face.
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as Scoot, not separate sticker elements.
 
 Environment and context:
 [SCENE_CONTEXT]
@@ -40,9 +42,12 @@ Soft linework, rounded shapes, gentle shading.
 No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
 
 Composition:
-Centered, sticker-ready composition.
-Character and props only; no white sticker border.
-Transparent background preferred.
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of Scoot and his props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+Scoot and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
 
 Mood:
 Comfort, quiet humor, affectionate grumpiness, cozy companionship.

@@ -1,13 +1,9 @@
 #!/usr/bin/env python3
-import csv
-from pathlib import Path
-from datetime import datetime
-
-TEMPLATE_PATH = Path("prompt_template.txt")
-OUT_CSV = Path("prompts.csv")
-
-DEFAULT_N = 1
-DEFAULT_SIZE = "1024x1024"
+"""
+Character-specific configuration for Slime.
+This file contains only the DEFAULT_NEGATIVE and STYLES specific to this character.
+Use the centralized build_character_prompts.py script to generate the CSV.
+"""
 
 # Put your negative prompt here once; it will be copied into every row.
 DEFAULT_NEGATIVE = (
@@ -224,63 +220,5 @@ STYLES = [
     },
 ]
 
+# Required keys for template replacement validation
 REQUIRED_KEYS = ["INTERNAL_PRIMARY", "INTERNAL_SECONDARY", "MOUTH_STYLE", "EMOTIONAL_STATE", "POSE_PROP_CONTEXT"]
-
-
-def read_template() -> str:
-    if not TEMPLATE_PATH.exists():
-        raise SystemExit(f"Missing {TEMPLATE_PATH}. Create it and paste your prompt template inside.")
-    text = TEMPLATE_PATH.read_text(encoding="utf-8")
-    if not text.strip():
-        raise SystemExit(f"{TEMPLATE_PATH} is empty.")
-    return text
-
-
-def apply_replacements(template: str, repl: dict) -> str:
-    # Validate keys
-    missing = [k for k in REQUIRED_KEYS if k not in repl or not str(repl[k]).strip()]
-    if missing:
-        raise ValueError(f"Missing replacement(s): {', '.join(missing)}")
-
-    out = template
-    for key, val in repl.items():
-        out = out.replace(f"[{key}]", str(val).strip())
-    return out
-
-
-def main():
-    template = read_template()
-
-    # Safety: ensure placeholders exist in template
-    for k in REQUIRED_KEYS:
-        token = f"[{k}]"
-        if token not in template:
-            raise SystemExit(f"Template missing placeholder {token}")
-
-    stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
-    out_path = OUT_CSV  # keep stable filename
-    # If you prefer versioned outputs, uncomment:
-    # out_path = Path(f"prompts_generated_{stamp}.csv")
-
-    with out_path.open("w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=["id", "prompt", "negative", "n", "size"])
-        writer.writeheader()
-
-        for item in STYLES:
-            sid = item["id"]
-            prompt = apply_replacements(template, item["replacements"])
-            writer.writerow(
-                {
-                    "id": sid,
-                    "prompt": prompt.strip(),
-                    "negative": DEFAULT_NEGATIVE,
-                    "n": DEFAULT_N,
-                    "size": DEFAULT_SIZE,
-                }
-            )
-
-    print(f"Wrote: {out_path.resolve()}")
-
-
-if __name__ == "__main__":
-    main()

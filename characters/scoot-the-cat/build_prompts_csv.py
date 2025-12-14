@@ -1,287 +1,274 @@
 #!/usr/bin/env python3
-import csv
-from pathlib import Path
-from datetime import datetime
-
-TEMPLATE_PATH = Path("prompt_template.txt")
-OUT_CSV = Path("prompts.csv")
-
-DEFAULT_N = 1
-DEFAULT_SIZE = "1024x1024"
+"""
+Character-specific configuration for Scoot the Cat.
+This file contains only the DEFAULT_NEGATIVE and STYLES specific to this character.
+Use the centralized build_character_prompts.py script to generate the CSV.
+"""
 
 # Put your negative prompt here once; it will be copied into every row.
 DEFAULT_NEGATIVE = (
-    "Avoid tall or long-legged cats; avoid kittens or baby proportions;",
-    "avoid chibi or super-deformed styles; avoid anime or manga styles;",
+    "Avoid tall or long-legged cats; avoid kittens or baby proportions;"
+    "avoid chibi or super-deformed styles; avoid anime or manga styles;"
     "avoid hyper-realistic fur; avoid sharp claws or aggressive poses;"
     "avoid snarling or hissing; avoid exaggerated cartoon mouths; avoid neon colors;"
     "avoid harsh lighting; avoid detailed backgrounds;"
     "avoid logos or text except approved speech bubbles;"
-"
 )
 
 # Each entry becomes one CSV row.
 # Fill these out with your approved swaps; this is the “array of dictionaries” you asked for.
 STYLES = [
-   {
-        "id": "m_focus_headphones",
+    # -------------------------
+    # A) MONTHLY VIEW (10)
+    # Fast visual signals; minimal scene; legible in tiny calendar squares.
+    # -------------------------
+
+    {
+        "id": "scoot_m_calm_neutral",
         "replacements": {
-            "INTERNAL_PRIMARY": "a leaf or branch sprig",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "tiny subtle closed smile",
-            "EMOTIONAL_STATE": "calm concentration",
-            "POSE_PROP_CONTEXT": "wearing over-ear headphones; posture suggests quiet focus; no background elements",
+            "POSE_ACTION": (
+                "Standing or softly settled posture; body relaxed and balanced; neutral forward gaze; "
+                "no active motion; calm baseline day indicator."
+            ),
+            "ACCESSORY_OR_PROP": "No props.",
+            "SPEECH_BUBBLE": "None.",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "m_deep_work",
+        "id": "scoot_m_focus_deep_work",
         "replacements": {
-            "INTERNAL_PRIMARY": "a small gear",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "small neutral mouth, barely curved",
-            "EMOTIONAL_STATE": "deep work, steady and composed",
-            "POSE_PROP_CONTEXT": "subtle forward-leaning posture; no props; no background elements",
+            "POSE_ACTION": (
+                "Seated or grounded posture with a subtle forward lean; eyes gently narrowed with focus; "
+                "minimal movement; composed and intentional."
+            ),
+            "ACCESSORY_OR_PROP": (
+                "Wearing simple matte over-ear headphones; no logos; headphones sit naturally over ears."
+            ),
+            "SPEECH_BUBBLE": "None.",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "m_meeting_day",
+        "id": "scoot_m_tired_low_energy",
         "replacements": {
-            "INTERNAL_PRIMARY": "a tiny calendar page",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "neutral mouth",
-            "EMOTIONAL_STATE": "meeting-heavy day, polite and present",
-            "POSE_PROP_CONTEXT": "holding a simple matte notebook; no logos; no background elements",
+            "POSE_ACTION": (
+                "Slightly slumped posture; lowered head; soft shoulders; slow, heavy body language; "
+                "quiet fatigue without exaggeration."
+            ),
+            "ACCESSORY_OR_PROP": "No props.",
+            "SPEECH_BUBBLE": "None.",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "m_admin_errands",
+        "id": "scoot_m_overwhelmed",
         "replacements": {
-            "INTERNAL_PRIMARY": "a small checklist card",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "tiny subtle closed smile",
-            "EMOTIONAL_STATE": "getting things done, practical and calm",
-            "POSE_PROP_CONTEXT": "holding a minimalist clipboard; no text; no background elements",
+            "POSE_ACTION": (
+                "Compressed posture; body slightly hunched; tense stillness; "
+                "emotion conveyed through posture, not facial exaggeration."
+            ),
+            "ACCESSORY_OR_PROP": (
+                "A small, simple checklist card near one paw, lightly touched; no readable text."
+            ),
+            "SPEECH_BUBBLE": "A small speech bubble reading “…”",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "m_deadline_push",
+        "id": "scoot_m_rest_recovery",
         "replacements": {
-            "INTERNAL_PRIMARY": "a small hourglass",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "straight determined mouth",
-            "EMOTIONAL_STATE": "deadline push, focused resolve",
-            "POSE_PROP_CONTEXT": "upright posture; no props; no background elements",
+            "POSE_ACTION": (
+                "Fully relaxed posture; loafed or curled; eyes half-lidded or closed; "
+                "rest and permission to recharge."
+            ),
+            "ACCESSORY_OR_PROP": "A small neutral blanket corner tucked under Scoot; no patterns.",
+            "SPEECH_BUBBLE": "None.",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "m_travel_day",
+        "id": "scoot_m_appointment_obligation",
         "replacements": {
-            "INTERNAL_PRIMARY": "a realistic compass",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "neutral mouth with calm confidence",
-            "EMOTIONAL_STATE": "travel day, grounded anticipation",
-            "POSE_PROP_CONTEXT": "wearing a small backpack; no background elements",
+            "POSE_ACTION": (
+                "Upright, alert posture; waiting stance; eyes forward; calm presence, polite and ready."
+            ),
+            "ACCESSORY_OR_PROP": "A tiny minimalist clock icon near Scoot; no numbers; matte neutral tone.",
+            "SPEECH_BUBBLE": "None.",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "m_family_time",
+        "id": "scoot_m_travel_away",
         "replacements": {
-            "INTERNAL_PRIMARY": "a small heart charm",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "tiny subtle closed smile",
-            "EMOTIONAL_STATE": "family time, warm and steady",
-            "POSE_PROP_CONTEXT": "relaxed posture; no props; no background elements",
+            "POSE_ACTION": (
+                "Contained travel posture; sitting calmly with body subtly compressed as if in a seat; "
+                "grounded and steady, not dramatic."
+            ),
+            "ACCESSORY_OR_PROP": "A small luggage tag near Scoot’s paw; no readable text; no logos.",
+            "SPEECH_BUBBLE": "None.",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "m_rest_recharge",
+        "id": "scoot_m_productive_momentum",
         "replacements": {
-            "INTERNAL_PRIMARY": "a small sprig with leaf",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "relaxed resting mouth",
-            "EMOTIONAL_STATE": "rest day, permission to recharge",
-            "POSE_PROP_CONTEXT": "lying slightly flatter, more spread at the base; no props; no background elements",
+            "POSE_ACTION": (
+                "Open posture with a slight upward lift; gentle forward motion implied; "
+                "quiet confidence, not excitement."
+            ),
+            "ACCESSORY_OR_PROP": "A simple pen near one paw, lightly held; no branding.",
+            "SPEECH_BUBBLE": "None.",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "m_workout",
+        "id": "scoot_m_quiet_joy",
         "replacements": {
-            "INTERNAL_PRIMARY": "a small kettlebell",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "tiny subtle closed smile",
-            "EMOTIONAL_STATE": "training day, energized but controlled",
-            "POSE_PROP_CONTEXT": "holding a simple matte water bottle; no logos; no background elements",
+            "POSE_ACTION": (
+                "Softly uplifted posture; relaxed openness; subtle content expression; "
+                "emotion conveyed through ease and balance."
+            ),
+            "ACCESSORY_OR_PROP": "A small heart charm resting near Scoot; matte and minimal.",
+            "SPEECH_BUBBLE": "A small speech bubble reading “mwah”",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "m_sick_day",
+        "id": "scoot_m_reflection_pause",
         "replacements": {
-            "INTERNAL_PRIMARY": "a small thermometer icon",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "small flat mouth",
-            "EMOTIONAL_STATE": "low energy, taking it easy",
-            "POSE_PROP_CONTEXT": "slumped posture; no props; no background elements",
+            "POSE_ACTION": (
+                "Still, centered posture; gaze angled slightly downward; calm inward focus; "
+                "quiet pause without sadness."
+            ),
+            "ACCESSORY_OR_PROP": "A small closed journal near Scoot; no text; no logos.",
+            "SPEECH_BUBBLE": "None.",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
+        },
+    },
+
+    # -------------------------
+    # B) DAILY PAGE (10)
+    # More expressive; still restrained; supports tasks, notes, journaling.
+    # -------------------------
+
+    {
+        "id": "scoot_d_start_day_stretch",
+        "replacements": {
+            "POSE_ACTION": (
+                "Gentle morning stretch; body waking up; subtle upward motion; "
+                "no exaggerated arching; calm start."
+            ),
+            "ACCESSORY_OR_PROP": "No props.",
+            "SPEECH_BUBBLE": "None.",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "d_coffee_morning",
+        "id": "scoot_d_midday_checkin",
         "replacements": {
-            "INTERNAL_PRIMARY": "coffee beans",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "tiny subtle closed smile",
-            "EMOTIONAL_STATE": "slow morning readiness",
-            "POSE_PROP_CONTEXT": "holding a simple matte coffee mug; steam is subtle and minimal; no background elements",
+            "POSE_ACTION": (
+                "Balanced, grounded stance; neutral expression; calm presence meant to sit alongside notes."
+            ),
+            "ACCESSORY_OR_PROP": "A small sticky note near Scoot; blank; matte neutral tone.",
+            "SPEECH_BUBBLE": "None.",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "d_planning_session",
+        "id": "scoot_d_deep_focus_session",
         "replacements": {
-            "INTERNAL_PRIMARY": "a small pen nib",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "neutral mouth",
-            "EMOTIONAL_STATE": "planning and clarity, calm focus",
-            "POSE_PROP_CONTEXT": "holding a minimalist pen; no logos; no background elements",
+            "POSE_ACTION": (
+                "Forward-leaning focused posture; attentive eyes; minimal distractions; "
+                "composed, steady work mode."
+            ),
+            "ACCESSORY_OR_PROP": "Wearing simple matte over-ear headphones; no logos.",
+            "SPEECH_BUBBLE": "A small speech bubble reading “hmph”",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "d_problem_solving",
+        "id": "scoot_d_task_completion_relief",
         "replacements": {
-            "INTERNAL_PRIMARY": "a small puzzle piece",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "small neutral mouth, barely curved",
-            "EMOTIONAL_STATE": "working through complexity, steady",
-            "POSE_PROP_CONTEXT": "subtle leaning posture; no props; no background elements",
+            "POSE_ACTION": (
+                "Relaxed exhale posture; shoulders easing down; subtle sense of release; "
+                "no celebration, just calm relief."
+            ),
+            "ACCESSORY_OR_PROP": "A small checkmark card near Scoot; abstract mark only; no readable text.",
+            "SPEECH_BUBBLE": "A small speech bubble reading “…”",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "d_calls_day",
+        "id": "scoot_d_stuck_procrastination",
         "replacements": {
-            "INTERNAL_PRIMARY": "a simple phone handset icon",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "tiny subtle closed smile",
-            "EMOTIONAL_STATE": "calls and follow-ups, present and polite",
-            "POSE_PROP_CONTEXT": "holding a minimalist smartphone; blank screen; no background elements",
+            "POSE_ACTION": (
+                "Paused posture; slight head tilt; motion arrested; quiet resistance to starting; "
+                "emotion conveyed through stillness."
+            ),
+            "ACCESSORY_OR_PROP": "A small yarn string near one paw, untouched; minimal and neat.",
+            "SPEECH_BUBBLE": "A small speech bubble reading “hey.”",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "d_finance_day",
+        "id": "scoot_d_decision_making",
         "replacements": {
-            "INTERNAL_PRIMARY": "a small coin",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "neutral mouth with calm confidence",
-            "EMOTIONAL_STATE": "money admin, clear and disciplined",
-            "POSE_PROP_CONTEXT": "holding a simple envelope; no text; no background elements",
+            "POSE_ACTION": (
+                "Thoughtful pose; head slightly tilted; gaze off-center; calm evaluation, not anxiety."
+            ),
+            "ACCESSORY_OR_PROP": "A small open notebook near Scoot; blank pages; no text.",
+            "SPEECH_BUBBLE": "A small speech bubble reading “mrrp”",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "d_creative_build",
+        "id": "scoot_d_creative_work",
         "replacements": {
-            "INTERNAL_PRIMARY": "a small lightbulb",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "tiny subtle closed smile",
-            "EMOTIONAL_STATE": "building something new, quietly excited",
-            "POSE_PROP_CONTEXT": "holding a minimalist sticky note; no text; no background elements",
+            "POSE_ACTION": (
+                "Open exploratory posture; gentle paw movement implied; quiet curiosity; "
+                "playful but restrained."
+            ),
+            "ACCESSORY_OR_PROP": "Batting a small fluffy yarn ball with one paw; neutral colors; no clutter.",
+            "SPEECH_BUBBLE": "None.",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "d_emails_inbox",
+        "id": "scoot_d_late_afternoon_fatigue",
         "replacements": {
-            "INTERNAL_PRIMARY": "a small envelope",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "small neutral mouth, barely curved",
-            "EMOTIONAL_STATE": "inbox cleanup, steady and practical",
-            "POSE_PROP_CONTEXT": "holding a simple mail tray; no text; no background elements",
+            "POSE_ACTION": (
+                "Heavier posture; lowered energy; soft droop in stance; not asleep yet, just drained."
+            ),
+            "ACCESSORY_OR_PROP": "No props.",
+            "SPEECH_BUBBLE": "A small speech bubble reading “…”",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "d_tired_late",
+        "id": "scoot_d_evening_winddown",
         "replacements": {
-            "INTERNAL_PRIMARY": "a small crescent moon",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "relaxed resting mouth",
-            "EMOTIONAL_STATE": "late day fatigue, gentle exhaustion",
-            "POSE_PROP_CONTEXT": "slightly slumped posture; no props; no background elements",
+            "POSE_ACTION": (
+                "Relaxed seated or reclining posture; eyes softened; body decompressing; calm wind-down."
+            ),
+            "ACCESSORY_OR_PROP": "A small matte tea mug near Scoot; no logos; no steam overload.",
+            "SPEECH_BUBBLE": "None.",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
     {
-        "id": "d_overwhelmed",
+        "id": "scoot_d_end_of_day_reflection",
         "replacements": {
-            "INTERNAL_PRIMARY": "crumpled paper note",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "small flat mouth",
-            "EMOTIONAL_STATE": "overloaded, barely holding it together",
-            "POSE_PROP_CONTEXT": "posture subtly tense; no props; no background elements",
-        },
-    },
-    {
-        "id": "d_journal_reflection",
-        "replacements": {
-            "INTERNAL_PRIMARY": "a small leaf sprig",
-            "INTERNAL_SECONDARY": "air bubbles only",
-            "MOUTH_STYLE": "neutral mouth",
-            "EMOTIONAL_STATE": "reflection, honest and calm",
-            "POSE_PROP_CONTEXT": "resting posture; no props; no background elements",
+            "POSE_ACTION": (
+                "Still, grounded posture; inward-facing calm; quiet presence meant to close the day."
+            ),
+            "ACCESSORY_OR_PROP": "A small closed journal near Scoot; no text; no logos.",
+            "SPEECH_BUBBLE": "A small speech bubble reading “mwah”",
+            "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
 ]
 
-REQUIRED_KEYS = ["INTERNAL_PRIMARY", "INTERNAL_SECONDARY", "MOUTH_STYLE", "EMOTIONAL_STATE", "POSE_PROP_CONTEXT"]
 
-
-def read_template() -> str:
-    if not TEMPLATE_PATH.exists():
-        raise SystemExit(f"Missing {TEMPLATE_PATH}. Create it and paste your prompt template inside.")
-    text = TEMPLATE_PATH.read_text(encoding="utf-8")
-    if not text.strip():
-        raise SystemExit(f"{TEMPLATE_PATH} is empty.")
-    return text
-
-
-def apply_replacements(template: str, repl: dict) -> str:
-    # Validate keys
-    missing = [k for k in REQUIRED_KEYS if k not in repl or not str(repl[k]).strip()]
-    if missing:
-        raise ValueError(f"Missing replacement(s): {', '.join(missing)}")
-
-    out = template
-    for key, val in repl.items():
-        out = out.replace(f"[{key}]", str(val).strip())
-    return out
-
-
-def main():
-    template = read_template()
-
-    # Safety: ensure placeholders exist in template
-    for k in REQUIRED_KEYS:
-        token = f"[{k}]"
-        if token not in template:
-            raise SystemExit(f"Template missing placeholder {token}")
-
-    stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
-    out_path = OUT_CSV  # keep stable filename
-    # If you prefer versioned outputs, uncomment:
-    # out_path = Path(f"prompts_generated_{stamp}.csv")
-
-    with out_path.open("w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=["id", "prompt", "negative", "n", "size"])
-        writer.writeheader()
-
-        for item in STYLES:
-            sid = item["id"]
-            prompt = apply_replacements(template, item["replacements"])
-            writer.writerow(
-                {
-                    "id": sid,
-                    "prompt": prompt.strip(),
-                    "negative": DEFAULT_NEGATIVE,
-                    "n": DEFAULT_N,
-                    "size": DEFAULT_SIZE,
-                }
-            )
-
-    print(f"Wrote: {out_path.resolve()}")
-
-
-if __name__ == "__main__":
-    main()
+# Required keys for template replacement validation
+REQUIRED_KEYS = ["POSE_ACTION", "ACCESSORY_OR_PROP", "SPEECH_BUBBLE", "SCENE_CONTEXT"]
