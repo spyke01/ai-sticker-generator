@@ -1,0 +1,510 @@
+{
+    "id": "fe5a80f0-d307-46c2-87a6-1f80ad73d8b1",
+    "revision": 0,
+    "last_node_id": 8,
+    "last_link_id": 11,
+    "nodes": [
+        {
+            "id": 4,
+            "type": "EmptyLatentImage",
+            "pos": [
+                950.7572297286321,
+                291.714587249194
+            ],
+            "size": [
+                270,
+                106
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "width",
+                    "name": "width",
+                    "type": "INT",
+                    "widget": {
+                        "name": "width"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "height",
+                    "name": "height",
+                    "type": "INT",
+                    "widget": {
+                        "name": "height"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "batch_size",
+                    "name": "batch_size",
+                    "type": "INT",
+                    "widget": {
+                        "name": "batch_size"
+                    },
+                    "link": null
+                }
+            ],
+            "outputs": [
+                {
+                    "localized_name": "LATENT",
+                    "name": "LATENT",
+                    "type": "LATENT",
+                    "links": [
+                        6
+                    ]
+                }
+            ],
+            "properties": {
+                "Node name for S&R": "EmptyLatentImage"
+            },
+            "widgets_values": [
+                1024,
+                1024,
+                1
+            ]
+        },
+        {
+            "id": 2,
+            "type": "CLIPTextEncode",
+            "pos": [
+                824.3321574642196,
+                -216.29906352761276
+            ],
+            "size": [
+                400,
+                200
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "clip",
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 10
+                },
+                {
+                    "localized_name": "text",
+                    "name": "text",
+                    "type": "STRING",
+                    "widget": {
+                        "name": "text"
+                    },
+                    "link": null
+                }
+            ],
+            "outputs": [
+                {
+                    "localized_name": "CONDITIONING",
+                    "name": "CONDITIONING",
+                    "type": "CONDITIONING",
+                    "links": [
+                        7
+                    ]
+                }
+            ],
+            "title": "CLIP Text Encode (Prompt)  - Positive",
+            "properties": {
+                "Node name for S&R": "CLIPTextEncode"
+            },
+            "widgets_values": [
+                "2D flat illustration, sticker design, character-focused, simple shapes, clean vector-like shading, soft gradients only, no painterly texture, no realistic lighting, cartoon illustration style, not 3D, not photorealistic, designed as a planner sticker/nA minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.\n\nBody shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.\n\nColor and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.\n\nInternal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:\n\nPrimary internal motif: [INTERNAL_PRIMARY]\n\nSecondary internal motif (optional): [INTERNAL_SECONDARY]\nInternal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.\n\nFace and emotion:\n\nEyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.\n\nMouth: [MOUTH_STYLE].\n\nEmotional tone: [EMOTIONAL_STATE].\nExpression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.\n\nPose, props, and environment:\n[POSE_PROP_CONTEXT].\nProps and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.\n\nComposition: centered, sticker-ready composition with a thin white offset border following the full silhouette, including any environmental elements that are part of the sticker (e.g., airplane seat or window). Background remains clean and uncluttered.\n\nIllustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.\n\nMood: quiet humanity, emotional honesty, subtle fantasy charm./nplain neutral background or no background, character isolated, background elements minimal and subordinate, sticker composition"
+            ]
+        },
+        {
+            "id": 3,
+            "type": "CLIPTextEncode",
+            "pos": [
+                829.0027265956317,
+                35.37739165853378
+            ],
+            "size": [
+                400,
+                200
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "clip",
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 11
+                },
+                {
+                    "localized_name": "text",
+                    "name": "text",
+                    "type": "STRING",
+                    "widget": {
+                        "name": "text"
+                    },
+                    "link": null
+                }
+            ],
+            "outputs": [
+                {
+                    "localized_name": "CONDITIONING",
+                    "name": "CONDITIONING",
+                    "type": "CONDITIONING",
+                    "links": [
+                        8
+                    ]
+                }
+            ],
+            "title": "CLIP Text Encode (Prompt) - Negative",
+            "properties": {
+                "Node name for S&R": "CLIPTextEncode"
+            },
+            "widgets_values": [
+                "photorealistic, realism, 3D render, glass, crystal, resin, product photography, studio lighting, reflections, oil painting, watercolor, painterly brush strokes, complex background, scenery, environment, dramatic lighting, volumetric light, hyper-detailed texture, noise, grain, text, watermark, logo"
+            ]
+        },
+        {
+            "id": 1,
+            "type": "CheckpointLoaderSimple",
+            "pos": [
+                357.0434653584813,
+                -290.0463142462104
+            ],
+            "size": [
+                270,
+                98
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "ckpt_name",
+                    "name": "ckpt_name",
+                    "type": "COMBO",
+                    "widget": {
+                        "name": "ckpt_name"
+                    },
+                    "link": null
+                }
+            ],
+            "outputs": [
+                {
+                    "localized_name": "MODEL",
+                    "name": "MODEL",
+                    "type": "MODEL",
+                    "links": [
+                        5
+                    ]
+                },
+                {
+                    "localized_name": "CLIP",
+                    "name": "CLIP",
+                    "type": "CLIP",
+                    "links": [
+                        10,
+                        11
+                    ]
+                },
+                {
+                    "localized_name": "VAE",
+                    "name": "VAE",
+                    "type": "VAE",
+                    "links": [
+                        3
+                    ]
+                }
+            ],
+            "properties": {
+                "Node name for S&R": "CheckpointLoaderSimple"
+            },
+            "widgets_values": [
+                "sd_xl_base_1.0.safetensors"
+            ]
+        },
+        {
+            "id": 5,
+            "type": "KSampler",
+            "pos": [
+                1595.357090559031,
+                -281.0051273141859
+            ],
+            "size": [
+                270,
+                262
+            ],
+            "flags": {},
+            "order": 4,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "model",
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 5
+                },
+                {
+                    "localized_name": "positive",
+                    "name": "positive",
+                    "type": "CONDITIONING",
+                    "link": 7
+                },
+                {
+                    "localized_name": "negative",
+                    "name": "negative",
+                    "type": "CONDITIONING",
+                    "link": 8
+                },
+                {
+                    "localized_name": "latent_image",
+                    "name": "latent_image",
+                    "type": "LATENT",
+                    "link": 6
+                },
+                {
+                    "localized_name": "seed",
+                    "name": "seed",
+                    "type": "INT",
+                    "widget": {
+                        "name": "seed"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "steps",
+                    "name": "steps",
+                    "type": "INT",
+                    "widget": {
+                        "name": "steps"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "cfg",
+                    "name": "cfg",
+                    "type": "FLOAT",
+                    "widget": {
+                        "name": "cfg"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "sampler_name",
+                    "name": "sampler_name",
+                    "type": "COMBO",
+                    "widget": {
+                        "name": "sampler_name"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "scheduler",
+                    "name": "scheduler",
+                    "type": "COMBO",
+                    "widget": {
+                        "name": "scheduler"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "denoise",
+                    "name": "denoise",
+                    "type": "FLOAT",
+                    "widget": {
+                        "name": "denoise"
+                    },
+                    "link": null
+                }
+            ],
+            "outputs": [
+                {
+                    "localized_name": "LATENT",
+                    "name": "LATENT",
+                    "type": "LATENT",
+                    "links": [
+                        9
+                    ]
+                }
+            ],
+            "properties": {
+                "Node name for S&R": "KSampler"
+            },
+            "widgets_values": [
+                843774110490506,
+                "randomize",
+                24,
+                4,
+                "dpmpp_2m",
+                "karras",
+                1
+            ]
+        },
+        {
+            "id": 6,
+            "type": "VAEDecode",
+            "pos": [
+                1946.2860005774653,
+                76.21037568175144
+            ],
+            "size": [
+                140,
+                46
+            ],
+            "flags": {},
+            "order": 5,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "samples",
+                    "name": "samples",
+                    "type": "LATENT",
+                    "link": 9
+                },
+                {
+                    "localized_name": "vae",
+                    "name": "vae",
+                    "type": "VAE",
+                    "link": 3
+                }
+            ],
+            "outputs": [
+                {
+                    "localized_name": "IMAGE",
+                    "name": "IMAGE",
+                    "type": "IMAGE",
+                    "links": [
+                        4
+                    ]
+                }
+            ],
+            "properties": {
+                "Node name for S&R": "VAEDecode"
+            }
+        },
+        {
+            "id": 7,
+            "type": "SaveImage",
+            "pos": [
+                2193.939575673538,
+                76.56589129386366
+            ],
+            "size": [
+                270,
+                270
+            ],
+            "flags": {},
+            "order": 6,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "images",
+                    "name": "images",
+                    "type": "IMAGE",
+                    "link": 4
+                },
+                {
+                    "localized_name": "filename_prefix",
+                    "name": "filename_prefix",
+                    "type": "STRING",
+                    "widget": {
+                        "name": "filename_prefix"
+                    },
+                    "link": null
+                }
+            ],
+            "outputs": [],
+            "properties": {},
+            "widgets_values": [
+                "ComfyUI"
+            ]
+        }
+    ],
+    "links": [
+        [
+            3,
+            1,
+            2,
+            6,
+            1,
+            "VAE"
+        ],
+        [
+            4,
+            6,
+            0,
+            7,
+            0,
+            "IMAGE"
+        ],
+        [
+            5,
+            1,
+            0,
+            5,
+            0,
+            "MODEL"
+        ],
+        [
+            6,
+            4,
+            0,
+            5,
+            3,
+            "LATENT"
+        ],
+        [
+            7,
+            2,
+            0,
+            5,
+            1,
+            "CONDITIONING"
+        ],
+        [
+            8,
+            3,
+            0,
+            5,
+            2,
+            "CONDITIONING"
+        ],
+        [
+            9,
+            5,
+            0,
+            6,
+            0,
+            "LATENT"
+        ],
+        [
+            10,
+            1,
+            1,
+            2,
+            0,
+            "CLIP"
+        ],
+        [
+            11,
+            1,
+            1,
+            3,
+            0,
+            "CLIP"
+        ]
+    ],
+    "groups": [],
+    "config": {},
+    "extra": {
+        "ds": {
+            "scale": 0.9291161968614622,
+            "offset": [
+                -427.86030317118934,
+                482.01070176157845
+            ]
+        },
+        "workflowRendererVersion": "LG"
+    },
+    "version": 0.4
+}

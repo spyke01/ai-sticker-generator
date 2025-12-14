@@ -1,0 +1,34 @@
+A minimalist yet fantasy-inspired sticker illustration of a green slime character, designed as a consistent recurring character.
+
+Body shape: organic, fluid, amorphous, naturally pooled and softly slumped; short and wide, low profile, wider at the base with gentle asymmetry. The silhouette resembles a low pooled dome, softly flattened at the top, with subtle outward spread at the base as if affected by gravity. Smooth gelatin form with rounded contours, slight surface ripples, and soft contour lines along the edges to suggest thickness and motion. Elastic and alive; never square, blocky, triangular, tall, or rigid.
+
+Color and material: semi-transparent, luminous fantasy-green palette inspired by classic RPG slimes; vibrant emerald-to-lime gradient, brighter at the center with a subtle inner glow. Edges slightly darker and more saturated. Light visibly passes through the gel. Avoid pale, gray, or sickly greens.
+
+Internal elements: faint floating objects inside the slime, softly blurred and partially obscured by the gel; always include a few air bubbles plus:
+
+Primary internal motif: [INTERNAL_PRIMARY]
+
+Secondary internal motif (optional): [INTERNAL_SECONDARY]
+Internal elements must feel suspended within the slime, not printed on the surface; tasteful, subtle, and fantasy-coded, never cluttered or macabre.
+
+Face and emotion:
+
+Eyes: two small oval eyes in near-black or deep charcoal; shape and spacing may subtly adjust to reflect mood.
+
+Mouth: [MOUTH_STYLE].
+
+Emotional tone: [EMOTIONAL_STATE].
+Expression remains restrained and adult; emotion is conveyed through posture, eye shape, and context rather than exaggerated facial features.
+
+Pose, props, and environment:
+[POSE_PROP_CONTEXT].
+Props and environments are modern, understated, matte, and neutral in color; no logos or branding. The slime subtly deforms around any props or surfaces it touches. Environmental elements should support the scene without overpowering the character.
+
+Composition: centered, sticker-ready composition with the slime and all props forming a single cohesive silhouette. No drawn outline or sticker border; do not include any white or offset border. Background should be transparent; artwork must export cleanly with an alpha channel. All parts of the slime and props must be fully opaque at the outer edge, with translucency and glow contained inside the silhouette only. The slime character and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+
+Illustration style: clean, professional, and understated; playful but not cute. Soft, slightly imperfect line work; smooth gradients and gentle highlights; no harsh outlines, no heavy texture, no photorealism.
+
+Mood: quiet humanity, emotional honesty, subtle fantasy charm.
+
+Lighting and rendering constraints:
+Soft internal glow only; no ambient scene lighting. Do not tint the background. No cinematic lighting, no atmospheric haze, no vignette, no color wash outside the slime silhouette. Any glow must be contained strictly within the slime body and props. The background must remain visually neutral and inactive, serving only as transparency, never as part of the scene.
