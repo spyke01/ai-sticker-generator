@@ -2,6 +2,44 @@
 
 A multi-character sticker generation system supporting both OpenAI and ComfyUI workflows with centralized prompt management.
 
+## Installation
+
+### Prerequisites
+- Python 3.8 or higher
+- OpenAI API key (for OpenAI image generation)
+- ComfyUI server (optional, for ComfyUI workflows)
+
+### Setup
+
+1. **Clone or download this repository**
+
+2. **Install Python dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Configure environment variables:**
+   ```bash
+   cp .env.example .env
+   ```
+   
+   Edit `.env` and add your OpenAI API key:
+   ```
+   OPENAI_API_KEY=your_api_key_here
+   ```
+
+4. **For ComfyUI workflows (optional):**
+   - Install and run ComfyUI server on `http://127.0.0.1:8000` (default)
+   - Or set `COMFY_URL` environment variable to your ComfyUI server URL
+
+### Quick Start
+
+Generate prompts and images for the default character:
+```bash
+python build_character_prompts.py
+python generate_images.py
+```
+
 ## Structure
 
 ```
@@ -92,6 +130,17 @@ STYLES = [
 ```
 
 4. Run `python build_character_prompts.py` to generate CSVs for all characters
+
+## Environment Variables
+
+- `OPENAI_API_KEY` - Required for OpenAI image generation
+- `COMFY_URL` - ComfyUI server URL (default: `http://127.0.0.1:8000`)
+
+## Dependencies
+
+- `openai` - OpenAI API client for image generation
+- `python-dotenv` - Environment variable management
+- `requests` - HTTP requests for ComfyUI workflows
 
 ## Character System Benefits
 
