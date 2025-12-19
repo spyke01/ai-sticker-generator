@@ -89,7 +89,7 @@ def generate_single_image_set(row: Dict[str, Any], row_index: int, run_dir: Path
 
         # Images API (gpt-image-1)
         resp = client.images.generate(
-            model="gpt-image-1",
+            model="gpt-image-1.5",
             prompt=final_prompt,
             size=size,
             n=n,

@@ -28,15 +28,74 @@ def load_character_config(character_name: str):
     config_module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(config_module)
     
-    # Extract required configuration
+    # Check if this is the new flexible format (has CATS array)
+    if hasattr(config_module, 'CATS'):
+        return load_flexible_config(config_module)
+    else:
+        # Legacy format
+        try:
+            return {
+                'DEFAULT_NEGATIVE': config_module.DEFAULT_NEGATIVE,
+                'STYLES': config_module.STYLES,
+                'REQUIRED_KEYS': getattr(config_module, 'REQUIRED_KEYS', []),
+                'format': 'legacy'
+            }
+        except AttributeError as e:
+            raise SystemExit(f"Missing required configuration in {config_file}: {e}")
+
+
+def load_flexible_config(config_module):
+    """Load configuration for the new flexible format with CATS array."""
     try:
+        cats = config_module.CATS
+        base_styles = getattr(config_module, 'BASE_STYLES', [])
+        extra_styles = getattr(config_module, 'EXTRA_STYLES', [])
+        required_keys = getattr(config_module, 'REQUIRED_KEYS', [])
+        
+        # Combine all styles
+        all_styles = []
+        
+        # For each cat, create style variations
+        for cat in cats:
+            cat_id = cat['id']
+            cat_replacements = cat['replacements']
+            
+            # Add base styles for this cat
+            for style in base_styles:
+                style_copy = {
+                    'id': f"{cat_id}_{style['id']}",
+                    'replacements': {**cat_replacements, **style['replacements']}
+                }
+                all_styles.append(style_copy)
+            
+            # Add extra styles for this cat
+            for style in extra_styles:
+                style_copy = {
+                    'id': f"{cat_id}_{style['id']}",
+                    'replacements': {**cat_replacements, **style['replacements']}
+                }
+                all_styles.append(style_copy)
+            
+            # Check for cat-specific snippet arrays (like APOLLO_POSE_SNIPPETS, ARTEMIS_TALKY_SNIPPETS, ARES_WOBBLY_SNIPPETS)
+            for attr_name in dir(config_module):
+                if attr_name.endswith('_SNIPPETS') and attr_name.startswith(cat_id.upper()):
+                    snippets = getattr(config_module, attr_name)
+                    for snippet in snippets:
+                        snippet_copy = {
+                            'id': f"{cat_id}_{snippet['id']}",
+                            'replacements': {**cat_replacements, **snippet['replacements']}
+                        }
+                        all_styles.append(snippet_copy)
+        
         return {
             'DEFAULT_NEGATIVE': config_module.DEFAULT_NEGATIVE,
-            'STYLES': config_module.STYLES,
-            'REQUIRED_KEYS': getattr(config_module, 'REQUIRED_KEYS', []),
+            'STYLES': all_styles,
+            'REQUIRED_KEYS': required_keys,
+            'format': 'flexible'
         }
+        
     except AttributeError as e:
-        raise SystemExit(f"Missing required configuration in {config_file}: {e}")
+        raise SystemExit(f"Missing required configuration for flexible format: {e}")
 
 
 def read_template(character_path: Path) -> str:
@@ -92,7 +151,7 @@ def generate_character_csv(character_name: str) -> bool:
         sorted_styles = sorted(config['STYLES'], key=lambda x: x["id"])
         
         with out_path.open("w", newline="", encoding="utf-8") as f:
-            writer = csv.DictWriter(f, fieldnames=["id", "prompt", "negative", "n", "size"])
+            writer = csv.DictWriter(f, fieldnames=["id", "prompt", "negative", "n", "size"], quoting=csv.QUOTE_ALL)
             writer.writeheader()
 
             for item in sorted_styles:

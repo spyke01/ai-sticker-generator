@@ -1,0 +1,55 @@
+A minimalist yet warm, character-driven illustration intended for use as a planner sticker of a cat named [CAT_NAME], designed as a consistent recurring character for planner stickers.
+This is NOT a finished sticker layout. Do not add any white outline, stroke, sticker border, drop shadow, or offset edge to the character, speech bubble, or props.
+The artwork must consist only of the character and accessories with clean edges on a transparent background.
+
+Character identity:
+[CAT_IDENTITY]
+
+Face and expression:
+[CAT_FACE_EXPRESSION]
+
+Eyes:
+[CAT_EYES]
+
+Coat and coloring:
+[CAT_COAT]
+
+Personality cues:
+[CAT_PERSONALITY_CUES]
+
+Pose and body language:
+[POSE_ACTION]
+
+Movement is small and deliberate, never chaotic.
+
+Accessories and interaction:
+[ACCESSORY_OR_PROP]
+
+Accessories interact naturally with the cat’s body: paws touching, batting, holding, or leaning against objects.
+No floating objects unless intentionally stylized (e.g., speech bubbles).
+
+Speech bubble or vocalization (optional):
+[SPEECH_BUBBLE]
+
+Speech bubbles, if present, are small, rounded, and understated; placed near the mouth without covering the face. Speech bubbles are simple flat shapes with no outline, no stroke, and no border. They are fully opaque shapes integrated into the same illustration layer as the cat, not separate sticker elements.
+
+Environment and context:
+[SCENE_CONTEXT]
+
+Background elements are minimal, soft, and supportive of planner use. No clutter, no detailed rooms, no strong perspective.
+
+Illustration style:
+Clean, professional, and warm; playful but not childish.
+Soft linework, rounded shapes, gentle shading.
+No harsh outlines, no heavy texture, no photorealism, no anime, no chibi.
+
+Composition:
+Centered, sticker-ready composition with the character and all props forming a single cohesive silhouette suitable for later die-cutting.
+No drawn outline or sticker border; do not include any white or offset border.
+No white outline, no sticker border, no offset edge, no stroke. No glow, no shadow, no ambient or cinematic lighting.
+Background should be transparent; artwork must export cleanly with an alpha channel.
+All parts of the cat and its props must be fully opaque at the outer edge, with any softness or translucency contained inside the silhouette only.
+The cat and any props must have a clean, continuous outer silhouette suitable for die-cutting; no gaps, no floating fragments, no disconnected elements.
+
+Mood:
+Comfort, quiet humor, cozy companionship.

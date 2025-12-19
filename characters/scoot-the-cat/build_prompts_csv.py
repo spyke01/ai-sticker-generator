@@ -267,6 +267,61 @@ STYLES = [
             "SCENE_CONTEXT": "No background elements; transparent background only.",
         },
     },
+
+    # -------------------------
+    # Extras
+    # -------------------------
+    # {
+    #     "id": "scoot_d_side_belly_up_cuddle",
+    #     "replacements": {
+    #         "POSE_ACTION": (
+    #             "Scoot is lying fully on his side with his belly partially exposed; "
+    #             "short legs lifted gently into the air; front paws softly curled upward; "
+    #             "body relaxed and floppy, conveying trust, comfort, and cozy affection."
+    #         ),
+    #         "ACCESSORY_OR_PROP": "None.",
+    #         "SPEECH_BUBBLE": "None.",
+    #         "SCENE_CONTEXT": "No background elements; transparent background only.",
+    #     },
+    # },
+    # {
+    #     "id": "scoot_d_side_playful_reach",
+    #     "replacements": {
+    #         "POSE_ACTION": (
+    #             "Scoot is lying on his side with one or both front paws raised upward as if stretching "
+    #             "or gently reaching; body slightly twisted; relaxed, playful, and unguarded."
+    #         ),
+    #         "ACCESSORY_OR_PROP": "A small colorful plastic spring toy near one paw; no logos.",
+    #         "SPEECH_BUBBLE": "None.",
+    #         "SCENE_CONTEXT": "No background elements; transparent background only.",
+    #     },
+    # },
+    # {
+    #     "id": "scoot_m_meerkat_checking_up",
+    #     "replacements": {
+    #         "POSE_ACTION": (
+    #             "Scoot is sitting upright like a meerkat, balanced on his hind legs; "
+    #             "short body stretched as tall as it can go; front paws lifted close to his chest; "
+    #             "posture slightly wobbly and endearing as he peers upward to see something above."
+    #         ),
+    #         "ACCESSORY_OR_PROP": "None.",
+    #         "SPEECH_BUBBLE": "None.",
+    #         "SCENE_CONTEXT": "No background elements; transparent background only.",
+    #     },
+    # },
+    # {
+    #     "id": "scoot_m_meerkat_ready_to_jump",
+    #     "replacements": {
+    #         "POSE_ACTION": (
+    #             "Scoot is sitting upright like a meerkat with his body stretched tall; "
+    #             "front paws raised slightly forward; posture tense but cute, "
+    #             "as if preparing to jump upward onto a nearby surface."
+    #         ),
+    #         "ACCESSORY_OR_PROP": "None.",
+    #         "SPEECH_BUBBLE": "A small speech bubble reading “mrrp”.",
+    #         "SCENE_CONTEXT": "No background elements; transparent background only.",
+    #     },
+    # },
 ]
 
 
